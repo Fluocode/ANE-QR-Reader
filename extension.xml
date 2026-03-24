@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension xmlns="http://ns.adobe.com/air/extension/22.0">
+    <id>com.fluocode.ane.barcodescanner</id>
+    <versionNumber>0.1.0</versionNumber>
+    <platforms>
+        <platform name="Android-ARM">
+            <applicationDeployment>
+                <nativeLibrary>BarcodeScannerANE.jar</nativeLibrary>
+                <initializer>com.fluocode.ane.barcodescanner.BarcodeScannerANE</initializer>
+                <finalizer>com.fluocode.ane.barcodescanner.BarcodeScannerANE</finalizer>
+            </applicationDeployment>
+        </platform>
+        <platform name="Android-ARM64">
+            <applicationDeployment>
+                <nativeLibrary>BarcodeScannerANE.jar</nativeLibrary>
+                <initializer>com.fluocode.ane.barcodescanner.BarcodeScannerANE</initializer>
+                <finalizer>com.fluocode.ane.barcodescanner.BarcodeScannerANE</finalizer>
+            </applicationDeployment>
+        </platform>
+        <platform name="Android-x86">
+            <applicationDeployment>
+                <nativeLibrary>BarcodeScannerANE.jar</nativeLibrary>
+                <initializer>com.fluocode.ane.barcodescanner.BarcodeScannerANE</initializer>
+                <finalizer>com.fluocode.ane.barcodescanner.BarcodeScannerANE</finalizer>
+            </applicationDeployment>
+        </platform>
+        <platform name="iPhone-ARM">
+            <applicationDeployment>
+                <nativeLibrary>libBarcodeScannerANE.a</nativeLibrary>
+                <initializer>BarcodeScannerANEInitializer</initializer>
+                <finalizer>BarcodeScannerANEFinalizer</finalizer>
+            </applicationDeployment>
+        </platform>
+        <platform name="iPhone-x86">
+            <applicationDeployment>
+                <nativeLibrary>libBarcodeScannerANE.a</nativeLibrary>
+                <initializer>BarcodeScannerANEInitializer</initializer>
+                <finalizer>BarcodeScannerANEFinalizer</finalizer>
+            </applicationDeployment>
+        </platform>
+        <platform name="default">
+            <applicationDeployment/>
+        </platform>
+    </platforms>
+</extension>

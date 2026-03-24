@@ -1,0 +1,20 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+    // Gradle 8.5 + AGP 8.1 (matriz oficial Google; JDK 17–21).
+    plugins {
+        id 'com.android.library' version '8.1.4'
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = "BarcodeScannerANE"
+include(":library")

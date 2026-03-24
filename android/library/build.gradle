@@ -1,0 +1,129 @@
+plugins {
+    id 'com.android.library'
+}
+
+android {
+    namespace 'com.fluocode.ane.barcodescanner'
+    compileSdk 34
+    defaultConfig {
+        minSdk 21
+        consumerProguardFiles 'consumer-rules.pro'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
+
+def freJar = file("${rootProject.projectDir}/libs/FlashRuntimeExtensions.jar")
+
+dependencies {
+    compileOnly files(freJar)
+}
+
+project.afterEvaluate {
+    tasks.withType(JavaCompile).configureEach { task ->
+        task.doFirst {
+            if (!freJar.exists()) {
+                throw new GradleException(
+                        "Missing ${freJar.absolutePath}\n" +
+                                "Add FlashRuntimeExtensions.jar under android/libs (local copy from the AIR SDK)."
+                )
+            }
+        }
+    }
+
+    tasks.register('exportAneJar', Jar) {
+        dependsOn tasks.named('compileReleaseJavaWithJavac')
+        archiveFileName.set('BarcodeScannerANE.jar')
+        def aneAndroidDirs = [
+                file("${rootProject.projectDir}/../ANE/Android-ARM"),
+                file("${rootProject.projectDir}/../ANE/Android-ARM64"),
+                file("${rootProject.projectDir}/../ANE/Android-x86")
+        ]
+        aneAndroidDirs.each { it.mkdirs() }
+        destinationDirectory.set(aneAndroidDirs[0])
+        def javac = tasks.named('compileReleaseJavaWithJavac', JavaCompile).get()
+        from(javac.destinationDirectory)
+        duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+        doLast {
+            def out = file("${aneAndroidDirs[0]}/BarcodeScannerANE.jar")
+            if (out.exists()) {
+                aneAndroidDirs[1..<aneAndroidDirs.size()].each { dir ->
+                    copy {
+                        from out
+                        into dir
+                    }
+                }
+            }
+        }
+    }
+
+    tasks.register('exportZbarNativeLibs') {
+        group = 'distribution'
+        description = 'Extract ZBar JNI .so files from qreader.ane into ANE/Android-* /libs'
+        def aneRoot = file("${rootProject.projectDir}/../ANE")
+        def candidates = [
+                file("${rootProject.projectDir}/../qr-zbar-ane-master/qreader.ane"),
+                file("${rootProject.projectDir}/qreader.ane")
+        ]
+        def abiToAneFolder = [
+                'armeabi-v7a': 'Android-ARM',
+                'arm64-v8a'  : 'Android-ARM64',
+                'x86'        : 'Android-x86'
+        ]
+        doLast {
+            def zbarAne = candidates.find { it.exists() }
+            if (zbarAne == null) {
+                logger.lifecycle("exportZbarNativeLibs: no qreader.ane in candidate paths. " +
+                        "Copy libiconv.so and libzbarjni.so into ANE/Android-*/libs per ABI.")
+                return
+            }
+            def zip = new java.util.zip.ZipFile(zbarAne)
+            try {
+                def written = [:].withDefault { new java.util.HashSet<String>() }
+                zip.stream().forEach { e ->
+                    if (e.directory) {
+                        return
+                    }
+                    def name = e.name.replace('\\', '/')
+                    if (!name.endsWith('libzbarjni.so') && !name.endsWith('libiconv.so')) {
+                        return
+                    }
+                    def abi = null
+                    if (name.contains('/armeabi-v7a/')) {
+                        abi = 'armeabi-v7a'
+                    } else if (name.contains('/arm64-v8a/')) {
+                        abi = 'arm64-v8a'
+                    } else if (name.contains('/x86/') && !name.contains('x86_64')) {
+                        abi = 'x86'
+                    }
+                    if (abi == null) {
+                        return
+                    }
+                    def base = name.substring(name.lastIndexOf('/') + 1)
+                    def folder = abiToAneFolder[abi]
+                    if (folder == null) {
+                        return
+                    }
+                    def destDir = file("${aneRoot}/${folder}/libs/${abi}")
+                    destDir.mkdirs()
+                    def outFile = file("${destDir}/${base}")
+                    if (written[folder].contains(base)) {
+                        return
+                    }
+                    outFile.withOutputStream { os -> zip.getInputStream(e).transferTo(os) }
+                    written[folder].add(base)
+                    logger.lifecycle("exportZbarNativeLibs: ${outFile}")
+                }
+            } finally {
+                zip.close()
+            }
+        }
+    }
+}

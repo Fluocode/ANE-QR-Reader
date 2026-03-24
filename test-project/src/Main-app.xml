@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<application xmlns="http://ns.adobe.com/air/application/51.2">
+    <id>com.fluocode.afterglow</id>
+    <versionNumber>0.1.0</versionNumber>
+    <versionLabel>0.1.0</versionLabel>
+    <filename>Main</filename>
+    <name>Test Barcode ANE</name>
+    <initialWindow>
+		  <depthAndStencil>true</depthAndStencil>
+        <content>Main.swf</content>
+        <systemChrome>standard</systemChrome>
+        <transparent>false</transparent>
+        <visible>true</visible>
+        <fullScreen>true</fullScreen>
+        <renderMode>direct</renderMode>
+        <autoOrients>false</autoOrients>
+    <aspectRatio>portrait</aspectRatio>
+    </initialWindow>
+
+    <extensions>
+		<extensionID>com.fluocode.ane.barcodescanner</extensionID>
+	</extensions>
+
+    <android>
+	<buildArchitectures>armv7,armv8,x86,x64</buildArchitectures>
+        <manifestAdditions><![CDATA[<manifest android:installLocation="auto">
+                <uses-permission android:name="android.permission.CAMERA"/>
+                <uses-feature android:name="android.hardware.camera" android:required="false"/>
+                <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+                <application android:enabled="true" android:largeHeap="true" android:hardwareAccelerated="true" android:allowBackup="true" android:usesCleartextTraffic="true">
+                </application>
+            </manifest>
+        ]]></manifestAdditions>
+    </android>
+
+    <iPhone>
+        <InfoAdditions><![CDATA[
+            <key>NSCameraUsageDescription</key>
+            <string>This app tests the barcode reader extension.</string>
+            <key>UIDeviceFamily</key>
+            <array>
+                <string>1</string>
+                <string>2</string>
+            </array>
+        ]]></InfoAdditions>
+        <requestedDisplayResolution>high</requestedDisplayResolution>
+    </iPhone>
+</application>

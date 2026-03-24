@@ -1,0 +1,125 @@
+{
+  "aneName": "barcodescanner",
+  "platforms": [
+    {
+      "path": "C:\\Users\\esdeb\\Documentos\\_PROJECTS\\ANE-QR-Reader\\ANE\\actionscript",
+      "selected": true,
+      "platformName": "AS3 Code",
+      "name": "AS3 Code"
+    },
+    {
+      "path": "C:\\Users\\esdeb\\Documentos\\_PROJECTS\\ANE-QR-Reader\\ANE\\default",
+      "selected": true,
+      "platformName": "default",
+      "name": "default"
+    },
+    {
+      "path": "C:\\Users\\esdeb\\Documentos\\_PROJECTS\\ANE-QR-Reader\\ANE\\Android-ARM",
+      "selected": true,
+      "platformName": "Android-ARM",
+      "name": "Android-ARM"
+    },
+    {
+      "path": "C:\\Users\\esdeb\\Documentos\\_PROJECTS\\ANE-QR-Reader\\ANE\\Android-ARM64",
+      "selected": true,
+      "platformName": "Android-ARM64",
+      "name": "Android-ARM64"
+    },
+    {
+      "path": "C:\\Users\\esdeb\\Documentos\\_PROJECTS\\ANE-QR-Reader\\ANE\\Android-x86",
+      "selected": true,
+      "platformName": "Android-x86",
+      "name": "Android-x86"
+    },
+    {
+      "path": "",
+      "selected": false,
+      "platformName": "Android-x64",
+      "name": "Android-x64"
+    },
+    {
+      "path": "",
+      "selected": false,
+      "platformName": "Android",
+      "name": "Android"
+    },
+    {
+      "path": "C:\\Users\\esdeb\\Documentos\\_PROJECTS\\ANE-QR-Reader\\ANE\\iPhone-ARM",
+      "selected": true,
+      "platformName": "iPhone-ARM",
+      "name": "iPhone-ARM"
+    },
+    {
+      "path": "C:\\Users\\esdeb\\Documentos\\_PROJECTS\\ANE-QR-Reader\\ANE\\iPhone-x86",
+      "selected": true,
+      "platformName": "iPhone-x86",
+      "name": "iPhone-x86"
+    },
+    {
+      "path": "",
+      "selected": false,
+      "platformName": "appleTV-ARM",
+      "name": "appleTV-ARM"
+    },
+    {
+      "path": "",
+      "selected": false,
+      "platformName": "appleTV-x86",
+      "name": "appleTV-x86"
+    },
+    {
+      "path": "",
+      "selected": false,
+      "platformName": "MacOS-x86",
+      "name": "MacOS-x86"
+    },
+    {
+      "path": "",
+      "selected": false,
+      "platformName": "MacOS-x86-64",
+      "name": "MacOS-x86-64"
+    },
+    {
+      "path": "",
+      "selected": false,
+      "platformName": "Windows-x86",
+      "name": "Windows-x86"
+    },
+    {
+      "path": "",
+      "selected": false,
+      "platformName": "Windows-x86-64",
+      "name": "Windows-x86-64"
+    },
+    {
+      "path": "",
+      "selected": false,
+      "platformName": "Linux-x86-64",
+      "name": "Linux-x86-64"
+    },
+    {
+      "path": "",
+      "selected": false,
+      "platformName": "Linux-ARM64",
+      "name": "Linux-ARM64"
+    },
+    {
+      "path": "C:\\Users\\esdeb\\Documentos\\_PROJECTS\\ANE-QR-Reader\\android\\library\\build\\outputs\\aar\\library-release.aar",
+      "selected": true,
+      "platformName": "",
+      "name": "pathAAR"
+    },
+    {
+      "path": "C:\\path\\to\\your\\library.a",
+      "selected": false,
+      "platformName": "",
+      "name": "pathALibrary"
+    },
+    {
+      "path": "C:\\Users\\esdeb\\Documentos\\_PROJECTS\\ANE-QR-Reader\\test-project\\libs\\barcodescanner.ane",
+      "selected": true,
+      "platformName": "",
+      "name": "pathANEinCode"
+    }
+  ]
+}

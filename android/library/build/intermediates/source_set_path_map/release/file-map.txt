@@ -1,0 +1,7 @@
+com.fluocode.ane.barcodescanner.library-pngs-0 C:\Users\esdeb\Documentos\_PROJECTS\ANE-QR-Reader\android\library\build\generated\res\pngs\release
+com.fluocode.ane.barcodescanner.library-resValues-1 C:\Users\esdeb\Documentos\_PROJECTS\ANE-QR-Reader\android\library\build\generated\res\resValues\release
+com.fluocode.ane.barcodescanner.library-mergeReleaseResources-2 C:\Users\esdeb\Documentos\_PROJECTS\ANE-QR-Reader\android\library\build\intermediates\incremental\release\mergeReleaseResources\merged.dir
+com.fluocode.ane.barcodescanner.library-mergeReleaseResources-3 C:\Users\esdeb\Documentos\_PROJECTS\ANE-QR-Reader\android\library\build\intermediates\incremental\release\mergeReleaseResources\stripped.dir
+com.fluocode.ane.barcodescanner.library-merged_res-4 C:\Users\esdeb\Documentos\_PROJECTS\ANE-QR-Reader\android\library\build\intermediates\merged_res\release
+com.fluocode.ane.barcodescanner.library-main-5 C:\Users\esdeb\Documentos\_PROJECTS\ANE-QR-Reader\android\library\src\main\res
+com.fluocode.ane.barcodescanner.library-release-6 C:\Users\esdeb\Documentos\_PROJECTS\ANE-QR-Reader\android\library\src\release\res

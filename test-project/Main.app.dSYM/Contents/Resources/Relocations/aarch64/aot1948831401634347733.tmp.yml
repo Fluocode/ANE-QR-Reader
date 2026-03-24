@@ -1,0 +1,106 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/fluocode/Desktop/ANE-QR-Reader/test-project/aot1948831401634347733.tmp'
+relocations:
+  - { offset: 0x47, size: 0x8, addend: 0x0, symName: __ZL25BarcodeScannerContextInitPvPKhS_PjPPK17FRENamedFunction_, symObjAddr: 0x3810, symBinAddr: 0x1006E972C, symSize: 0x74 }
+  - { offset: 0x6E, size: 0x8, addend: 0x0, symName: __ZZL25BarcodeScannerContextInitPvPKhS_PjPPK17FRENamedFunction_E6kFuncs, symObjAddr: 0x6DB8, symBinAddr: 0x100945AC8, symSize: 0x0 }
+  - { offset: 0x32E3, size: 0x8, addend: 0x0, symName: '-[BarcodePreviewContainerView layoutSubviews]', symObjAddr: 0x0, symBinAddr: 0x1006E5F2C, symSize: 0xAC }
+  - { offset: 0x3313, size: 0x8, addend: 0x0, symName: '-[BarcodePreviewContainerView previewLayerRef]', symObjAddr: 0xAC, symBinAddr: 0x1006E5FD8, symSize: 0x20 }
+  - { offset: 0x3347, size: 0x8, addend: 0x0, symName: '-[BarcodePreviewContainerView setPreviewLayerRef:]', symObjAddr: 0xCC, symBinAddr: 0x1006E5FF8, symSize: 0x14 }
+  - { offset: 0x3384, size: 0x8, addend: 0x0, symName: '-[BarcodePreviewContainerView .cxx_destruct]', symObjAddr: 0xE0, symBinAddr: 0x1006E600C, symSize: 0x10 }
+  - { offset: 0x33B4, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController initWithFREContext:]', symObjAddr: 0xF0, symBinAddr: 0x1006E601C, symSize: 0xD4 }
+  - { offset: 0x3440, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController activeInterfaceOrientation]', symObjAddr: 0x1C4, symBinAddr: 0x1006E60F0, symSize: 0x2B0 }
+  - { offset: 0x3498, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController captureOrientationMatchingInterface]', symObjAddr: 0x474, symBinAddr: 0x1006E63A0, symSize: 0x20 }
+  - { offset: 0x34DB, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController updateCaptureVideoOrientation]', symObjAddr: 0x494, symBinAddr: 0x1006E63C0, symSize: 0x14C }
+  - { offset: 0x354C, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController mapStageRect:toHostView:]', symObjAddr: 0x5E0, symBinAddr: 0x1006E650C, symSize: 0x200 }
+  - { offset: 0x3712, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController hostView]', symObjAddr: 0x7E0, symBinAddr: 0x1006E670C, symSize: 0x4AC }
+  - { offset: 0x37A1, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController ensureContainer]', symObjAddr: 0xC8C, symBinAddr: 0x1006E6BB8, symSize: 0x54 }
+  - { offset: 0x37E5, size: 0x8, addend: 0x0, symName: __ZL19dispatchAsyncToMainU13block_pointerFvvE, symObjAddr: 0xCE0, symBinAddr: 0x1006E6C0C, symSize: 0x6C }
+  - { offset: 0x38B2, size: 0x8, addend: 0x0, symName: '___43-[BarcodeScannerController ensureContainer]_block_invoke', symObjAddr: 0xD4C, symBinAddr: 0x1006E6C78, symSize: 0x2B0 }
+  - { offset: 0x3903, size: 0x8, addend: 0x0, symName: ___copy_helper_block_ea8_32s, symObjAddr: 0xFFC, symBinAddr: 0x1006E6F28, symSize: 0x8 }
+  - { offset: 0x3927, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_ea8_32s, symObjAddr: 0x1004, symBinAddr: 0x1006E6F30, symSize: 0x8 }
+  - { offset: 0x3944, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController applyPreviewFrame]', symObjAddr: 0x100C, symBinAddr: 0x1006E6F38, symSize: 0x378 }
+  - { offset: 0x3A9E, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setPreviewBoundsX:y:w:h:stageW:stageH:]', symObjAddr: 0x1384, symBinAddr: 0x1006E72B0, symSize: 0xA0 }
+  - { offset: 0x3B4B, size: 0x8, addend: 0x0, symName: '___66-[BarcodeScannerController setPreviewBoundsX:y:w:h:stageW:stageH:]_block_invoke', symObjAddr: 0x1424, symBinAddr: 0x1006E7350, symSize: 0x94 }
+  - { offset: 0x3BD2, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setPreviewBoundsX:y:w:h:]', symObjAddr: 0x14B8, symBinAddr: 0x1006E73E4, symSize: 0xC }
+  - { offset: 0x3C3D, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setPreviewScaleMode:]', symObjAddr: 0x14C4, symBinAddr: 0x1006E73F0, symSize: 0x144 }
+  - { offset: 0x3CA2, size: 0x8, addend: 0x0, symName: '___48-[BarcodeScannerController setPreviewScaleMode:]_block_invoke', symObjAddr: 0x1608, symBinAddr: 0x1006E7534, symSize: 0x84 }
+  - { offset: 0x3CE1, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setPreviewCropNormalizedX:y:w:h:]', symObjAddr: 0x168C, symBinAddr: 0x1006E75B8, symSize: 0x4 }
+  - { offset: 0x3D3E, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setCameraPosition:]', symObjAddr: 0x1690, symBinAddr: 0x1006E75BC, symSize: 0xA0 }
+  - { offset: 0x3D8F, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setOverlayPNGData:]', symObjAddr: 0x1730, symBinAddr: 0x1006E765C, symSize: 0x98 }
+  - { offset: 0x3DE4, size: 0x8, addend: 0x0, symName: '___46-[BarcodeScannerController setOverlayPNGData:]_block_invoke', symObjAddr: 0x17C8, symBinAddr: 0x1006E76F4, symSize: 0x11C }
+  - { offset: 0x3E49, size: 0x8, addend: 0x0, symName: ___copy_helper_block_ea8_32s40s, symObjAddr: 0x18E4, symBinAddr: 0x1006E7810, symSize: 0x28 }
+  - { offset: 0x3E6F, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_ea8_32s40s, symObjAddr: 0x190C, symBinAddr: 0x1006E7838, symSize: 0x28 }
+  - { offset: 0x3E8C, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController clearOverlay]', symObjAddr: 0x1934, symBinAddr: 0x1006E7860, symSize: 0x54 }
+  - { offset: 0x3ED1, size: 0x8, addend: 0x0, symName: '___40-[BarcodeScannerController clearOverlay]_block_invoke', symObjAddr: 0x1988, symBinAddr: 0x1006E78B4, symSize: 0x78 }
+  - { offset: 0x3F10, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController symbologiesFromFormats:]', symObjAddr: 0x1A00, symBinAddr: 0x1006E792C, symSize: 0x580 }
+  - { offset: 0x3F9D, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController buildBarcodeRequest]', symObjAddr: 0x1F80, symBinAddr: 0x1006E7EAC, symSize: 0x178 }
+  - { offset: 0x3FDE, size: 0x8, addend: 0x0, symName: '___47-[BarcodeScannerController buildBarcodeRequest]_block_invoke', symObjAddr: 0x20F8, symBinAddr: 0x1006E8024, symSize: 0x2C8 }
+  - { offset: 0x411C, size: 0x8, addend: 0x0, symName: ___copy_helper_block_ea8_32w, symObjAddr: 0x23C0, symBinAddr: 0x1006E82EC, symSize: 0xC }
+  - { offset: 0x4142, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_ea8_32w, symObjAddr: 0x23CC, symBinAddr: 0x1006E82F8, symSize: 0x8 }
+  - { offset: 0x415F, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController startScanWithFormats:]', symObjAddr: 0x23D4, symBinAddr: 0x1006E8300, symSize: 0x19C }
+  - { offset: 0x41DF, size: 0x8, addend: 0x0, symName: '___49-[BarcodeScannerController startScanWithFormats:]_block_invoke', symObjAddr: 0x2570, symBinAddr: 0x1006E849C, symSize: 0x84 }
+  - { offset: 0x4232, size: 0x8, addend: 0x0, symName: '___49-[BarcodeScannerController startScanWithFormats:]_block_invoke_2', symObjAddr: 0x25F4, symBinAddr: 0x1006E8520, symSize: 0x8 }
+  - { offset: 0x4271, size: 0x8, addend: 0x0, symName: '___49-[BarcodeScannerController startScanWithFormats:]_block_invoke_3', symObjAddr: 0x25FC, symBinAddr: 0x1006E8528, symSize: 0x70 }
+  - { offset: 0x42E0, size: 0x8, addend: 0x0, symName: '___49-[BarcodeScannerController startScanWithFormats:]_block_invoke_4', symObjAddr: 0x266C, symBinAddr: 0x1006E8598, symSize: 0x3C }
+  - { offset: 0x4357, size: 0x8, addend: 0x0, symName: ___copy_helper_block_ea8_32s40b, symObjAddr: 0x26A8, symBinAddr: 0x1006E85D4, symSize: 0x34 }
+  - { offset: 0x437D, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController configureSession]', symObjAddr: 0x26DC, symBinAddr: 0x1006E8608, symSize: 0x6B4 }
+  - { offset: 0x44AA, size: 0x8, addend: 0x0, symName: '___44-[BarcodeScannerController configureSession]_block_invoke', symObjAddr: 0x2D90, symBinAddr: 0x1006E8CBC, symSize: 0x28 }
+  - { offset: 0x44F6, size: 0x8, addend: 0x0, symName: '___44-[BarcodeScannerController configureSession]_block_invoke_2', symObjAddr: 0x2DB8, symBinAddr: 0x1006E8CE4, symSize: 0x3C }
+  - { offset: 0x4552, size: 0x8, addend: 0x0, symName: '___44-[BarcodeScannerController configureSession]_block_invoke.83', symObjAddr: 0x2DF4, symBinAddr: 0x1006E8D20, symSize: 0x398 }
+  - { offset: 0x45A1, size: 0x8, addend: 0x0, symName: '___44-[BarcodeScannerController configureSession]_block_invoke_2.85', symObjAddr: 0x318C, symBinAddr: 0x1006E90B8, symSize: 0x28 }
+  - { offset: 0x45ED, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController captureOutput:didOutputSampleBuffer:fromConnection:]', symObjAddr: 0x31B4, symBinAddr: 0x1006E90E0, symSize: 0x230 }
+  - { offset: 0x46BC, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController stopScan]', symObjAddr: 0x33F4, symBinAddr: 0x1006E9310, symSize: 0xAC }
+  - { offset: 0x4715, size: 0x8, addend: 0x0, symName: '___36-[BarcodeScannerController stopScan]_block_invoke', symObjAddr: 0x34A0, symBinAddr: 0x1006E93BC, symSize: 0x8C }
+  - { offset: 0x4754, size: 0x8, addend: 0x0, symName: '___36-[BarcodeScannerController stopScan]_block_invoke_2', symObjAddr: 0x352C, symBinAddr: 0x1006E9448, symSize: 0xCC }
+  - { offset: 0x4793, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController dispose]', symObjAddr: 0x35F8, symBinAddr: 0x1006E9514, symSize: 0x4 }
+  - { offset: 0x47C2, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController freContext]', symObjAddr: 0x35FC, symBinAddr: 0x1006E9518, symSize: 0x8 }
+  - { offset: 0x47F6, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setFreContext:]', symObjAddr: 0x3604, symBinAddr: 0x1006E9520, symSize: 0x8 }
+  - { offset: 0x482F, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController session]', symObjAddr: 0x360C, symBinAddr: 0x1006E9528, symSize: 0x8 }
+  - { offset: 0x4863, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setSession:]', symObjAddr: 0x3614, symBinAddr: 0x1006E9530, symSize: 0xC }
+  - { offset: 0x48A0, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController previewLayer]', symObjAddr: 0x3620, symBinAddr: 0x1006E953C, symSize: 0x8 }
+  - { offset: 0x48D4, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setPreviewLayer:]', symObjAddr: 0x3628, symBinAddr: 0x1006E9544, symSize: 0xC }
+  - { offset: 0x4911, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController containerView]', symObjAddr: 0x3634, symBinAddr: 0x1006E9550, symSize: 0x8 }
+  - { offset: 0x4945, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setContainerView:]', symObjAddr: 0x363C, symBinAddr: 0x1006E9558, symSize: 0xC }
+  - { offset: 0x4982, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController overlayView]', symObjAddr: 0x3648, symBinAddr: 0x1006E9564, symSize: 0x8 }
+  - { offset: 0x49B6, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setOverlayView:]', symObjAddr: 0x3650, symBinAddr: 0x1006E956C, symSize: 0xC }
+  - { offset: 0x49F3, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController videoOutput]', symObjAddr: 0x365C, symBinAddr: 0x1006E9578, symSize: 0x8 }
+  - { offset: 0x4A27, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setVideoOutput:]', symObjAddr: 0x3664, symBinAddr: 0x1006E9580, symSize: 0xC }
+  - { offset: 0x4A64, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController barcodeRequest]', symObjAddr: 0x3670, symBinAddr: 0x1006E958C, symSize: 0x8 }
+  - { offset: 0x4A98, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setBarcodeRequest:]', symObjAddr: 0x3678, symBinAddr: 0x1006E9594, symSize: 0xC }
+  - { offset: 0x4AD5, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController sessionQueue]', symObjAddr: 0x3684, symBinAddr: 0x1006E95A0, symSize: 0x8 }
+  - { offset: 0x4B09, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setSessionQueue:]', symObjAddr: 0x368C, symBinAddr: 0x1006E95A8, symSize: 0xC }
+  - { offset: 0x4B46, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController visionQueue]', symObjAddr: 0x3698, symBinAddr: 0x1006E95B4, symSize: 0x8 }
+  - { offset: 0x4B7A, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setVisionQueue:]', symObjAddr: 0x36A0, symBinAddr: 0x1006E95BC, symSize: 0xC }
+  - { offset: 0x4BB7, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController processingFrame]', symObjAddr: 0x36AC, symBinAddr: 0x1006E95C8, symSize: 0x8 }
+  - { offset: 0x4BEB, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setProcessingFrame:]', symObjAddr: 0x36B4, symBinAddr: 0x1006E95D0, symSize: 0x8 }
+  - { offset: 0x4C22, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController previewFrame]', symObjAddr: 0x36BC, symBinAddr: 0x1006E95D8, symSize: 0xC }
+  - { offset: 0x4C54, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setPreviewFrame:]', symObjAddr: 0x36C8, symBinAddr: 0x1006E95E4, symSize: 0xC }
+  - { offset: 0x4C8F, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController videoGravity]', symObjAddr: 0x36D4, symBinAddr: 0x1006E95F0, symSize: 0x8 }
+  - { offset: 0x4CC3, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setVideoGravity:]', symObjAddr: 0x36DC, symBinAddr: 0x1006E95F8, symSize: 0x8 }
+  - { offset: 0x4CFE, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController devicePosition]', symObjAddr: 0x36E4, symBinAddr: 0x1006E9600, symSize: 0x8 }
+  - { offset: 0x4D32, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setDevicePosition:]', symObjAddr: 0x36EC, symBinAddr: 0x1006E9608, symSize: 0x8 }
+  - { offset: 0x4D6B, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController formatsFilter]', symObjAddr: 0x36F4, symBinAddr: 0x1006E9610, symSize: 0x8 }
+  - { offset: 0x4D9F, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setFormatsFilter:]', symObjAddr: 0x36FC, symBinAddr: 0x1006E9618, symSize: 0x8 }
+  - { offset: 0x4DDA, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController lastEmittedPayload]', symObjAddr: 0x3704, symBinAddr: 0x1006E9620, symSize: 0x8 }
+  - { offset: 0x4E0E, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setLastEmittedPayload:]', symObjAddr: 0x370C, symBinAddr: 0x1006E9628, symSize: 0x8 }
+  - { offset: 0x4E49, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController lastEmitDate]', symObjAddr: 0x3714, symBinAddr: 0x1006E9630, symSize: 0x8 }
+  - { offset: 0x4E7D, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setLastEmitDate:]', symObjAddr: 0x371C, symBinAddr: 0x1006E9638, symSize: 0xC }
+  - { offset: 0x4EBA, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController stageWidthHint]', symObjAddr: 0x3728, symBinAddr: 0x1006E9644, symSize: 0x8 }
+  - { offset: 0x4EEC, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setStageWidthHint:]', symObjAddr: 0x3730, symBinAddr: 0x1006E964C, symSize: 0x8 }
+  - { offset: 0x4F26, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController stageHeightHint]', symObjAddr: 0x3738, symBinAddr: 0x1006E9654, symSize: 0x8 }
+  - { offset: 0x4F58, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController setStageHeightHint:]', symObjAddr: 0x3740, symBinAddr: 0x1006E965C, symSize: 0x8 }
+  - { offset: 0x4F92, size: 0x8, addend: 0x0, symName: '-[BarcodeScannerController .cxx_destruct]', symObjAddr: 0x3748, symBinAddr: 0x1006E9664, symSize: 0xA8 }
+  - { offset: 0x4FC2, size: 0x8, addend: 0x0, symName: _BarcodeScannerANEInitializer, symObjAddr: 0x37F0, symBinAddr: 0x1006E970C, symSize: 0x20 }
+  - { offset: 0x5019, size: 0x8, addend: 0x0, symName: __ZL30BarcodeScannerContextFinalizerPv, symObjAddr: 0x3884, symBinAddr: 0x1006E97A0, symSize: 0x5C }
+  - { offset: 0x509A, size: 0x8, addend: 0x0, symName: _BarcodeScannerANEFinalizer, symObjAddr: 0x38E0, symBinAddr: 0x1006E97FC, symSize: 0x4 }
+  - { offset: 0x50BF, size: 0x8, addend: 0x0, symName: __ZL22nativeSetPreviewBoundsPvS_jPS_, symObjAddr: 0x38E4, symBinAddr: 0x1006E9800, symSize: 0xF4 }
+  - { offset: 0x5231, size: 0x8, addend: 0x0, symName: __ZL20controllerForContextPv, symObjAddr: 0x3E5C, symBinAddr: 0x1006E9D78, symSize: 0x40 }
+  - { offset: 0x528B, size: 0x8, addend: 0x0, symName: __ZL25nativeSetPreviewScaleModePvS_jPS_, symObjAddr: 0x39D8, symBinAddr: 0x1006E98F4, symSize: 0xC8 }
+  - { offset: 0x5379, size: 0x8, addend: 0x0, symName: __ZL30nativeSetPreviewCropNormalizedPvS_jPS_, symObjAddr: 0x3AA0, symBinAddr: 0x1006E99BC, symSize: 0xB8 }
+  - { offset: 0x5488, size: 0x8, addend: 0x0, symName: __ZL23nativeSetCameraPositionPvS_jPS_, symObjAddr: 0x3B58, symBinAddr: 0x1006E9A74, symSize: 0xC8 }
+  - { offset: 0x5551, size: 0x8, addend: 0x0, symName: __ZL19nativeSetOverlayPNGPvS_jPS_, symObjAddr: 0x3C20, symBinAddr: 0x1006E9B3C, symSize: 0xCC }
+  - { offset: 0x5670, size: 0x8, addend: 0x0, symName: __ZL18nativeClearOverlayPvS_jPS_, symObjAddr: 0x3CEC, symBinAddr: 0x1006E9C08, symSize: 0x54 }
+  - { offset: 0x56E8, size: 0x8, addend: 0x0, symName: __ZL15nativeStartScanPvS_jPS_, symObjAddr: 0x3D40, symBinAddr: 0x1006E9C5C, symSize: 0xC8 }
+  - { offset: 0x57B1, size: 0x8, addend: 0x0, symName: __ZL14nativeStopScanPvS_jPS_, symObjAddr: 0x3E08, symBinAddr: 0x1006E9D24, symSize: 0x54 }
+...

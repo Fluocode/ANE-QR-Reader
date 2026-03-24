@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\esdeb\Documentos\_PROJECTS\ANE-QR-Reader\android\library\build\intermediates\tmp\ProcessLibraryManifest\release\tempAndroidManifest13935120486009044573.xml:2:13-83
+INJECTED from C:\Users\esdeb\Documentos\_PROJECTS\ANE-QR-Reader\android\library\build\intermediates\tmp\ProcessLibraryManifest\release\tempAndroidManifest13935120486009044573.xml:2:13-83
+	package
+		INJECTED from C:\Users\esdeb\Documentos\_PROJECTS\ANE-QR-Reader\android\library\build\intermediates\tmp\ProcessLibraryManifest\release\tempAndroidManifest13935120486009044573.xml
+	xmlns:android
+		ADDED from C:\Users\esdeb\Documentos\_PROJECTS\ANE-QR-Reader\android\library\build\intermediates\tmp\ProcessLibraryManifest\release\tempAndroidManifest13935120486009044573.xml:2:23-81
+uses-sdk
+INJECTED from C:\Users\esdeb\Documentos\_PROJECTS\ANE-QR-Reader\android\library\build\intermediates\tmp\ProcessLibraryManifest\release\tempAndroidManifest13935120486009044573.xml reason: use-sdk injection requested
+INJECTED from C:\Users\esdeb\Documentos\_PROJECTS\ANE-QR-Reader\android\library\build\intermediates\tmp\ProcessLibraryManifest\release\tempAndroidManifest13935120486009044573.xml
+INJECTED from C:\Users\esdeb\Documentos\_PROJECTS\ANE-QR-Reader\android\library\build\intermediates\tmp\ProcessLibraryManifest\release\tempAndroidManifest13935120486009044573.xml
+	android:targetSdkVersion
+		INJECTED from C:\Users\esdeb\Documentos\_PROJECTS\ANE-QR-Reader\android\library\build\intermediates\tmp\ProcessLibraryManifest\release\tempAndroidManifest13935120486009044573.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\esdeb\Documentos\_PROJECTS\ANE-QR-Reader\android\library\build\intermediates\tmp\ProcessLibraryManifest\release\tempAndroidManifest13935120486009044573.xml
